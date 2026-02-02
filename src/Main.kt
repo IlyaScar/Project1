@@ -4,7 +4,7 @@ fun main() {
 
     //val test: Any =  1
 
-    val invalidEmails: Array<String> = arrayOf("@mmmm", "плохоймэил")
+    val invalidEmails: Array<String> = arrayOf("@mmmm", "плохоймэил","тесттттт@mail.ru")
 
     val test2 = invalidEmails[1]
 
@@ -16,34 +16,10 @@ fun main() {
 
     println("$EnteredEmail Email was entered")
     println("$SystemErrorMessage")
-    println("EmailLength $EmailLength")
-    println("ErrorContainsWord 'формат'? ${SystemErrorMessage.contains(other = "формат")}")
+    println("EmailLength : $EmailLength")
+    println("ErrorContainsWord 'формат' : ${SystemErrorMessage.contains(other = "формат")}")
 
 
-
-
-
-    //println("$errorMessage  $test2")
-
-    var correctUsername = "testuser"
-    val correctPassword = "secret123"
-
-    //println(correctPassword)
-
-    val  expectWelcomeMessage = "Hi, $correctUsername!"
-    var actualWelcomeMessage = "Hi, $correctUsername"
-
-    println("Expected: $expectWelcomeMessage")
-    println("Actual: $actualWelcomeMessage")
-
-    val weakPassword: List<String> = listOf("123", "password", "qwerty", "admin")
-    val currentPassword = weakPassword[1]
-
-    val systemErrorMessage = "Pass is to easy"
-
-
-    println("PasswordToCheck: '$currentPassword'")
-    println("Length: ${currentPassword.length} letters")
 
 
 }
