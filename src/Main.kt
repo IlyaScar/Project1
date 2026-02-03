@@ -8,6 +8,7 @@ fun main() {
 
     val test2 = invalidEmails[1]
 
+    /**Именование val и var принято строго с маленькой буквы*/
     var SystemErrorMessage = "Неверный формат email"
 
     val EnteredEmail = test2
