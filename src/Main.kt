@@ -2,25 +2,18 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
 
-    //val test: Any =  1
-
     val invalidEmails: Array<String> = arrayOf("@mmmm", "плохоймэил","тесттттт@mail.ru")
-
     val test2 = invalidEmails[1]
 
     /**Именование val и var принято строго с маленькой буквы*/
-    var SystemErrorMessage = "Неверный формат email"
+    //поправил
+    var systemErrorMessage = "Неверный формат email"
+    val enteredEmail = test2
+    val emailLength = test2.length
 
-    val EnteredEmail = test2
-
-    val EmailLength = test2.length
-
-    println("$EnteredEmail Email was entered")
-    println("$SystemErrorMessage")
-    println("EmailLength : $EmailLength")
-    println("ErrorContainsWord 'формат' : ${SystemErrorMessage.contains(other = "формат")}")
-
-
-
+    println("$enteredEmail Email was entered")
+    println("$systemErrorMessage")
+    println("EmailLength : $emailLength")
+    println("ErrorContainsWord 'формат' : ${systemErrorMessage.contains(other = "формат")}")
 
 }
